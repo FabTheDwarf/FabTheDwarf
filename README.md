@@ -36,6 +36,7 @@ I enjoy exploring new technologies and solving problems. I'm also into design, h
 <br>
 
 # 📧 Contact
+<a href="https://fabienfrancezon.fr/"><img src="https://cdn.jsdelivr.net/npm/@twemoji/svg@latest/1f310.svg" alt="Portfolio" width="30" height="30"></a>&nbsp;
 <a href="mailto:francezonfabien@gmail.com"><img src="https://www.svgrepo.com/show/303161/gmail-icon-logo.svg" alt="Gmail" width="30" height="30"></a>&nbsp;
 <a href="https://www.linkedin.com/in/fabien-francezon-5977aa364/"><img src="https://www.svgrepo.com/show/303299/linkedin-icon-2-logo.svg" alt="LinkedIn" width="30" height="30"></a>
 <br><br>
